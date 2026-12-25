@@ -2,9 +2,9 @@
 
 Locks your laptop automatically when your trusted Bluetooth device walks out of range.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bluetooth LE](https://img.shields.io/badge/Bluetooth-LE%20RSSI-0082FC?style=flat-square&logo=bluetooth&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-6B7280?style=flat-square)
+![Python](https://img.shields.io/badge/Python-202020?style=flat-square&logo=python&logoColor=white)
+![Bluetooth LE](https://img.shields.io/badge/Bluetooth-LE%20RSSI-202020?style=flat-square&logo=bluetooth&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-202020?style=flat-square)
 
 ## How it works
 
